@@ -1,0 +1,20 @@
+{
+  "name": "santa2002-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:offline": "node build.mjs --offline",
+    "start": "npm run build && node serve.mjs",
+    "test": "node --test test/game.test.js"
+  },
+  "dependencies": {
+    "@fontsource/russo-one": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

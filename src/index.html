@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Santa">
+<meta name="theme-color" content="#060921"><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,"><title>Santa Claus in Trouble · 2002</title>
+<style>/*STYLE*/</style></head>
+<body>
+<main id="app">
+<canvas id="world"></canvas><canvas id="snow"></canvas>
+<div id="load"><b>Santa Claus in Trouble</b><div id="status">Загружаем зимнюю деревню…</div><progress max="100" value="4"></progress></div>
+<section id="menu" hidden>
+<div class="tools"><button id="audio" aria-label="Звук" title="Звук"></button><button id="music" aria-label="Музыка" title="Музыка"></button><button id="help" aria-label="Правила" title="Правила">?</button><button id="settings" aria-label="Настройки" title="Настройки"></button></div>
+<div class="mainmenu">
+<canvas id="logo" width="458" height="163" aria-label="Santa Claus in Trouble"></canvas>
+<button id="play"><span>▶</span> ИГРАТЬ</button>
+<div class="levels"><button id="prev" aria-label="Предыдущий уровень">‹</button><div id="number"></div><button id="next" aria-label="Следующий уровень">›</button></div>
+</div></section>
+<section id="hud" hidden>
+<div id="look"></div>
+<div id="life"><img id="doll" alt="Жизни"><canvas id="lives"></canvas></div>
+<canvas id="timer"></canvas>
+<div id="score"><canvas id="gifts"></canvas><canvas id="box" width="39" height="41"></canvas></div>
+<div class="tools right"><button id="center" aria-label="Вернуть камеру" title="Вернуть камеру"></button><button id="pause" aria-label="Пауза" title="Пауза">Ⅱ</button></div>
+<button id="guide"></button><canvas id="level"></canvas><canvas id="points"></canvas>
+<div id="pad" aria-label="Бег"><span>⌃</span><span>⌃</span><span>⌃</span><span>⌃</span><i></i></div>
+<button id="jump" aria-label="Прыжок">↑</button><div id="toast"></div></section>
+<section id="overlay" hidden>
+<div id="panel" role="dialog" aria-modal="true" aria-labelledby="title"><h1 id="title"></h1><div id="detail"></div>
+<div id="tune">
+<label>Графика <select id="graphics"><option value="eco">Экономная</option><option value="high" selected>Высокая</option><option value="max">Максимальная</option></select></label>
+<label>Высота прыжка <output id="heightValue"></output><input id="height" type="range" min="50" max="150" value="50"></label>
+<label>Скорость бега <output id="speedValue"></output><input id="speed" type="range" min="50" max="150" value="75"></label>
+</div>
+<button id="resume"></button><button id="home">В меню</button></div></section>
+<button id="full" aria-label="На весь экран" title="На весь экран"></button>
+<section id="fullHint" hidden><div role="dialog" aria-modal="true" aria-label="На весь экран"><h1>На весь экран</h1>Браузер не разрешил скрыть панели.<p>На iPhone открой игру в Safari, нажми «Поделиться» → «На экран Домой» и включи «Открывать как веб‑приложение», если этот пункт доступен.</p>На Android открой меню Chrome и выбери «Добавить на главный экран».<button id="closeHint">Понятно</button></div></section>
+</main>
+<script>/*CODE*/</script></body></html>
